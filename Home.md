@@ -12,7 +12,7 @@ Code example below:
     $oRS->delim = '-';   // STR
     $oRS->prefix = '';   // STR
     $oRS->suffix = '';   // STR
-    $oRS->count = 1;   // STR
+    $oRS->count = 1;   // INT
     $oRS->unique = false; //BOOL
     $oRS->flags = 3; // INT Bitmask (000011)
 
